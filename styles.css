@@ -699,6 +699,7 @@ button[type="submit"]:hover {
 .home-page main > section:nth-of-type(2) article p {
    margin: 0;
    color: #ffeadc;
+   background-color: transparent;
    font-size: 9px;
    line-height: 1.55;
 }
@@ -1725,4 +1726,5 @@ claude and chatgpt to find errors
         height: 230px;
     }
 }
+
 
