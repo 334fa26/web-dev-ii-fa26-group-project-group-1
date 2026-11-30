@@ -655,7 +655,7 @@ button[type="submit"]:hover {
 }
 
 .home-page main > section:nth-of-type(2) article {
-    background-color: transparent;
+    background-color: #ad4e32;
 }
 
 .home-page main > section:nth-of-type(2) > div {
