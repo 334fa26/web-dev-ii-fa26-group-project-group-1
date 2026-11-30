@@ -654,6 +654,10 @@ button[type="submit"]:hover {
    color: #fff;
 }
 
+.home-page main > section:nth-of-type(2) article {
+    background-color: transparent;
+}
+
 .home-page main > section:nth-of-type(2) > div {
    display: grid;
    grid-template-columns: 0.85fr 1.5fr;
@@ -699,7 +703,6 @@ button[type="submit"]:hover {
 .home-page main > section:nth-of-type(2) article p {
    margin: 0;
    color: #ffeadc;
-   background-color: transparent;
    font-size: 9px;
    line-height: 1.55;
 }
