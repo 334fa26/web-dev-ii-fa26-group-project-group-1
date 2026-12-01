@@ -188,7 +188,7 @@
             <div class="contactform">
                 <h2>Send us feedback!</h2>
 
-                <form action="#" method="post">
+                <form onsubmit="showMessage(event)">
                     <div class="formgroup">
                         <label for="first-name">First Name</label>
                         <input type="text" id="first-name" name="first-name" required="">
@@ -308,6 +308,16 @@
             <p>This site was created as part of the Web Development II course at Northwest Missouri State University and was developed to learn and enhance the concepts within that course. It is not intended for public use.</p>
         </div>
     </footer>
+    <!--claude helped with this section to fix the error screen popping up-->
+    <script>
+    function showMessage(event) {
+        event.preventDefault();
+
+        alert("Your form has been submitted successfully!");
+
+        event.target.reset();
+    }
+</script>
 </body>
 
 
